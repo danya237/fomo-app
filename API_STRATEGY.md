@@ -181,7 +181,7 @@ const loadNextClip = async () => {
 ```bash
 npm install tikwm  # TikTok
 # YouTube - вже є (youtube.ts)
-# TMDb - вже є (TMDB_API_KEY)
+# TMDb - вже є (EXPO_PUBLIC_TMDB_API_KEY)
 # Firebase - вже є
 # Streaming - вже є (streamingService.ts)
 ```

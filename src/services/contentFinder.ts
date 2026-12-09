@@ -72,7 +72,7 @@ export interface ContentFinderResult {
   fallbacksUsed: ('tiktok' | 'youtube' | 'tmdb')[];
 }
 
-const TMDB_API_KEY = process.env.TMDB_API_KEY || '';
+const TMDB_API_KEY = process.env.EXPO_PUBLIC_TMDB_API_KEY || '';
 const TMDB_API_BASE = 'https://api.themoviedb.org/3';
 
 class ContentFinderService {

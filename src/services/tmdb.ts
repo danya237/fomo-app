@@ -1,8 +1,7 @@
 import axios from 'axios';
 import type { Movie, MovieDetails, Video, Credits, Review } from '../types/movie';
 
-// TMDb API Key - Working! ✅
-const TMDB_API_KEY = '75d9423bc0ffb12337dfdfad7f61bf9a';
+const TMDB_API_KEY = process.env.EXPO_PUBLIC_TMDB_API_KEY || '';
 const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
 const TMDB_IMAGE_BASE_URL = 'https://image.tmdb.org/t/p';
 

@@ -29,7 +29,7 @@ interface StreamingProvider {
   purchasePrice?: number; // For purchase/rent
 }
 
-const TMDB_API_KEY = process.env.TMDB_API_KEY || '';
+const TMDB_API_KEY = process.env.EXPO_PUBLIC_TMDB_API_KEY || '';
 const TMDB_API_BASE = 'https://api.themoviedb.org/3';
 
 // Streaming provider IDs (from TMDb)

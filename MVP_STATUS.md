@@ -140,7 +140,7 @@ npm run web
 - EXPO_PUBLIC_FIREBASE_API_KEY ✅
 - EXPO_PUBLIC_FIREBASE_PROJECT_ID ✅
 - EXPO_PUBLIC_YOUTUBE_API_KEY ✅ (optional)
-- TMDB_API_KEY ✅
+- EXPO_PUBLIC_TMDB_API_KEY ✅
 
 **Server:** Expo Metro Bundler
 - Port: 8081
